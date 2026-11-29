@@ -1,40 +1,46 @@
 <ion-content [fullscreen]="true" class="tips-content">
-  <section class="tips-intro">
-    <span class="eyebrow">UN MOMENTO PARA VOS</span>
-    <h1>Un mimo para tu día 🌷</h1>
-    <p>
+  <section class="tips-intro bloom-page-intro">
+    <span class="eyebrow bloom-eyebrow">
+      UN MOMENTO PARA VOS
+    </span>
+
+    <h1 class="bloom-page-title">Un mimo para tu día 🌷</h1>
+
+    <p class="bloom-page-description">
       Pequeñas ideas y recordatorios para acompañarte
       en tu camino de bienestar.
     </p>
   </section>
 
   @if (loading) {
-  <div class="loading-state">
+  <div class="loading-state bloom-state">
     <ion-spinner name="crescent"></ion-spinner>
     <p>Preparando tus consejos...</p>
   </div>
   } @else if (error) {
-  <div class="message-state">
+  <div class="message-state bloom-state">
     <ion-icon name="leaf-outline"></ion-icon>
     <p>{{ error }}</p>
   </div>
   } @else if (consejos.length === 0) {
-  <div class="message-state">
+  <div class="message-state bloom-state">
     <p>Por ahora no hay consejos disponibles.</p>
   </div>
   } @else {
-  <section class="tips-list">
+  <section class="tips-list bloom-page-list">
     @for (consejo of consejos; track consejo.id) {
-    <ion-card class="tip-card">
-
+    <ion-card class="tip-card bloom-card">
       <img [src]="consejo.image" [alt]="consejo.title" class="tip-image" />
 
-      <ion-card-header>
-        <div class="tip-heading">
-          <div class="tip-icon">
+      <ion-card-header class="bloom-card-header">
+        <div class="tip-heading bloom-card-heading">
+          <div class="tip-icon bloom-icon-box">
             <ion-icon [name]="consejo.icon"></ion-icon>
           </div>
-          <ion-badge>{{ consejo.category }}</ion-badge>
+
+          <ion-badge class="bloom-category-badge">
+            {{ consejo.category }}
+          </ion-badge>
         </div>
 
         <ion-card-title>{{ consejo.title }}</ion-card-title>
@@ -43,7 +49,6 @@
       <ion-card-content>
         <p>{{ consejo.description }}</p>
       </ion-card-content>
-
     </ion-card>
     }
   </section>

@@ -4,20 +4,18 @@
 
 .day-container {
     max-width: 680px;
-    margin: 0 auto;
-    padding: 32px 22px 40px;
+    margin: auto;
+    padding: 28px 20px 36px;
 }
 
 .welcome-section {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 16px;
-    padding: 24px 22px;
+    gap: 12px;
+    padding: 20px;
     background: linear-gradient(135deg, #eee5f5, #f8eaf0);
-    border: 1px solid #eee3f1;
-    border-radius: 26px;
-    box-shadow: 0 5px 18px rgba(115, 91, 130, .06);
+    border-radius: 22px;
 }
 
 .welcome-text {
@@ -25,7 +23,7 @@
 }
 
 .current-date {
-    margin: 0 0 10px;
+    margin: 0 0 8px;
     color: #887694;
     font-size: 12px;
     font-weight: 600;
@@ -35,80 +33,65 @@
 
 .welcome-text h1 {
     margin: 0;
-    font-size: 29px;
-    font-weight: 700;
-    letter-spacing: -.7px;
+    color: #55445f;
+    font-size: 26px;
 }
 
 .welcome-message {
     max-width: 230px;
-    margin: 9px 0 0;
+    margin: 8px 0 0;
     color: #817389;
-    font-size: 14px;
+    font-size: 13px;
     line-height: 1.5;
 }
 
 .flower-decoration {
     display: flex;
-    flex-shrink: 0;
+    flex: 0 0 54px;
     align-items: center;
     justify-content: center;
-    width: 62px;
-    height: 62px;
+    height: 54px;
     color: #9277a3;
-    background: rgba(255, 255, 255, .65);
+    background: #ffffffa6;
     border-radius: 50%;
 }
 
 .flower-decoration ion-icon {
-    font-size: 36px;
+    font-size: 32px;
 }
 
 .summary-section,
 .habits-section {
-    margin-top: 30px;
+    margin-top: 26px;
 }
 
 .section-heading {
-    margin-bottom: 16px;
+    margin-bottom: 12px;
 }
 
 .section-heading h2,
 .period-info h3,
-.welcome-text h1,
 .habit-info h3,
-.habit-form h3,
 .summary-number {
     color: #55445f;
 }
 
-.section-heading h2,
-.period-info h3 {
+.section-heading h2 {
     margin: 0;
-    font-size: 20px;
-    font-weight: 700;
-}
-
-.period-info h3 {
-    font-size: 16px;
+    font-size: 19px;
 }
 
 .section-heading p,
 .period-info p {
     margin: 5px 0 0;
     color: #918498;
-    font-size: 13px;
-}
-
-.period-info p {
-    margin-top: 4px;
     font-size: 12px;
 }
 
 .summary-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 11px;
+    gap: 9px;
 }
 
 .summary-card {
@@ -116,11 +99,10 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 7px;
-    min-height: 95px;
-    padding: 14px 6px;
-    border: 1px solid #eee7f1;
-    border-radius: 20px;
+    gap: 6px;
+    min-height: 82px;
+    padding: 10px 4px;
+    border-radius: 16px;
 }
 
 .completed-card {
@@ -136,32 +118,27 @@
 }
 
 .summary-number {
-    font-size: 27px;
-    font-weight: 700;
+    font-size: 24px;
 }
 
 .summary-label {
     color: #817389;
-    font-size: 11px;
-    font-weight: 600;
+    font-size: 10px;
     text-align: center;
 }
 
 .habits-section {
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
 .habit-card {
     display: flex;
     align-items: center;
-    gap: 13px;
-    margin-bottom: 12px;
-    padding: 16px;
+    gap: 11px;
+    margin-bottom: 9px;
+    padding: 12px;
     background: #fff;
-    border: 1px solid #eee8f1;
-    border-radius: 20px;
-    box-shadow: 0 3px 12px rgba(115, 91, 130, .04);
-    transition: background .2s ease;
+    border-radius: 16px;
 }
 
 .habit-completed {
@@ -171,17 +148,17 @@
 .habit-emoji,
 .period-icon {
     display: flex;
-    flex-shrink: 0;
+    flex: 0 0 auto;
     align-items: center;
     justify-content: center;
 }
 
 .habit-emoji {
-    width: 46px;
-    height: 46px;
+    width: 40px;
+    height: 40px;
     background: #f5eff8;
-    border-radius: 15px;
-    font-size: 23px;
+    border-radius: 13px;
+    font-size: 21px;
 }
 
 .habit-info {
@@ -191,34 +168,31 @@
 
 .habit-info h3 {
     margin: 0;
-    font-size: 15px;
-    font-weight: 650;
+    font-size: 14px;
 }
 
 .habit-info p {
-    margin: 4px 0 7px;
+    margin: 4px 0 6px;
     color: #918498;
-    font-size: 12px;
+    font-size: 11px;
 }
 
 .habit-period {
     color: #9277a3;
     font-size: 11px;
-    font-weight: 600;
 }
 
 .habit-toggle {
     display: flex;
-    flex-shrink: 0;
+    flex: 0 0 34px;
     align-items: center;
     justify-content: center;
-    width: 38px;
-    height: 38px;
+    height: 34px;
     padding: 0;
     color: #b9a9c2;
     background: transparent;
     border: 0;
-    font-size: 27px;
+    font-size: 25px;
     cursor: pointer;
 }
 
@@ -227,40 +201,47 @@
 }
 
 .period-section {
-    margin-bottom: 24px;
+    margin-bottom: 20px;
 }
 
 .period-heading {
     display: flex;
     align-items: center;
-    gap: 12px;
-    margin-bottom: 12px;
-    padding: 4px 2px;
+    gap: 10px;
+    margin-bottom: 10px;
 }
 
 .period-icon {
-    width: 42px;
-    height: 42px;
+    width: 38px;
+    height: 38px;
     color: #9277a3;
     background: #eee7f5;
-    border-radius: 15px;
-    font-size: 22px;
+    border-radius: 13px;
+    font-size: 20px;
 }
 
 .period-info {
     flex: 1;
 }
 
+.period-info h3 {
+    margin: 0;
+    font-size: 15px;
+}
+
+.period-info p {
+    font-size: 11px;
+}
+
 .period-count {
     display: flex;
     align-items: center;
     justify-content: center;
-    min-width: 27px;
-    height: 27px;
-    padding: 0 8px;
+    min-width: 26px;
+    height: 26px;
+    padding: 0 7px;
     color: #9277a3;
     background: #eee7f5;
     border-radius: 20px;
     font-size: 12px;
-    font-weight: 600;
 }

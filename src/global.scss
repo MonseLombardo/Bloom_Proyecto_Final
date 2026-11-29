@@ -143,3 +143,112 @@
 .day-container .save-button:disabled {
     opacity: .45;
 }
+
+/* Bloom - estilos compartidos entre Misiones y Consejos */
+
+.bloom-page-intro,
+.bloom-page-list,
+.bloom-state {
+    width: 100%;
+    max-width: 680px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.bloom-page-intro {
+    padding: 32px 22px 22px;
+}
+
+.bloom-eyebrow {
+    color: #9b85bb;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+}
+
+.bloom-page-title {
+    margin: 10px 0 8px;
+    color: #55445f;
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: -.5px;
+}
+
+.bloom-page-description {
+    margin: 0;
+    color: #898195;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.bloom-page-list {
+    padding: 0 22px 40px;
+}
+
+.bloom-card {
+    width: 100%;
+    margin: 12px 0;
+    background: #fff;
+    border: 1px solid #eee8f1;
+    border-radius: 20px;
+    box-shadow: 0 3px 12px rgba(115, 91, 130, .05);
+}
+
+.bloom-card-header {
+    padding: 17px 17px 8px;
+}
+
+.bloom-card-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 13px;
+}
+
+.bloom-icon-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    color: #9277a3;
+    background: #f2edfa;
+    border-radius: 15px;
+}
+
+.bloom-icon-box ion-icon {
+    font-size: 23px;
+}
+
+.bloom-category-badge {
+    --background: #f8f1fa;
+    --color: #987ba9;
+    padding: 7px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.bloom-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 45px 22px;
+    color: #91849f;
+    text-align: center;
+}
+
+.bloom-state ion-spinner {
+    color: #a58bc1;
+}
+
+.bloom-state ion-icon {
+    color: #a58bc1;
+    font-size: 32px;
+}
+
+.bloom-state p {
+    font-size: 13px;
+    line-height: 1.6;
+}

@@ -2,53 +2,7 @@
     --background: #f8f5fb;
 }
 
-.tips-intro,
-.tips-list,
-.loading-state,
-.message-state {
-    width: 100%;
-    max-width: 680px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.tips-intro {
-    padding: 32px 22px 22px;
-}
-
-.eyebrow {
-    color: #9b85bb;
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 1.4px;
-}
-
-.tips-intro h1 {
-    margin: 10px 0 8px;
-    color: #55445f;
-    font-size: 27px;
-    font-weight: 700;
-    letter-spacing: -.5px;
-}
-
-.tips-intro p {
-    margin: 0;
-    color: #898195;
-    font-size: 14px;
-    line-height: 1.6;
-}
-
-.tips-list {
-    padding: 0 22px 40px;
-}
-
 .tip-card {
-    width: 100%;
-    margin: 12px 0;
-    background: #fff;
-    border: 1px solid #eee8f1;
-    border-radius: 20px;
-    box-shadow: 0 3px 12px rgba(115, 91, 130, .05);
     overflow: hidden;
 }
 
@@ -58,41 +12,6 @@
     height: 130px;
     object-fit: cover;
     object-position: center;
-}
-
-.tip-card ion-card-header {
-    padding: 17px 17px 8px;
-}
-
-.tip-heading {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 13px;
-}
-
-.tip-icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 44px;
-    height: 44px;
-    color: #9277a3;
-    background: #f2edfa;
-    border-radius: 15px;
-}
-
-.tip-icon ion-icon {
-    font-size: 23px;
-}
-
-.tip-heading ion-badge {
-    --background: #f8f1fa;
-    --color: #987ba9;
-    padding: 7px 10px;
-    border-radius: 20px;
-    font-size: 10px;
-    font-weight: 600;
 }
 
 .tip-card ion-card-title {
@@ -111,31 +30,4 @@
 
 .tip-card ion-card-content p {
     margin: 0;
-}
-
-.loading-state,
-.message-state {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    padding: 45px 22px;
-    color: #91849f;
-    text-align: center;
-}
-
-.loading-state ion-spinner {
-    color: #a58bc1;
-}
-
-.message-state ion-icon {
-    color: #a58bc1;
-    font-size: 32px;
-}
-
-.loading-state p,
-.message-state p {
-    font-size: 13px;
-    line-height: 1.6;
 }

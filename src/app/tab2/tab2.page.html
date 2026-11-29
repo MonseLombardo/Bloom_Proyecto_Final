@@ -1,43 +1,53 @@
 ﻿<ion-content [fullscreen]="true" class="missions-content">
-  <section class="missions-intro">
-    <span class="eyebrow">PEQUEÑOS PASOS, GRANDES CAMBIOS</span>
-    <h1>Misiones para vos ✨</h1>
-    <p>
+  <section class="missions-intro bloom-page-intro">
+    <span class="eyebrow bloom-eyebrow">
+      PEQUEÑOS PASOS, GRANDES CAMBIOS
+    </span>
+
+    <h1 class="bloom-page-title">Misiones para vos ✨</h1>
+
+    <p class="bloom-page-description">
       Regalate momentos para crecer, descubrir y cuidar de vos.
       Cada pequeño logro cuenta.
     </p>
   </section>
 
   @if (loading) {
-  <div class="loading-state">
+  <div class="loading-state bloom-state">
     <ion-spinner name="crescent"></ion-spinner>
     <p>Preparando tus misiones...</p>
   </div>
   } @else if (error) {
-  <div class="message-state">
+  <div class="message-state bloom-state">
     <ion-icon name="leaf-outline"></ion-icon>
     <p>{{ error }}</p>
   </div>
   } @else if (misiones.length === 0) {
-  <div class="message-state">
+  <div class="message-state bloom-state">
     <p>Por ahora no hay misiones disponibles.</p>
   </div>
   } @else {
-  <section class="missions-list">
+  <section class="missions-list bloom-page-list">
     @for (mision of misiones; track mision.id) {
-    <ion-card class="mission-card">
-      <ion-card-header>
-        <div class="mission-heading">
-          <div class="mission-icon">
+    <ion-card class="mission-card bloom-card">
+      <ion-card-header class="bloom-card-header">
+        <div class="mission-heading bloom-card-heading">
+          <div class="mission-icon bloom-icon-box">
             <ion-icon [name]="mision.icon"></ion-icon>
           </div>
-          <ion-badge>{{ mision.category }}</ion-badge>
+
+          <ion-badge class="bloom-category-badge">
+            {{ mision.category }}
+          </ion-badge>
         </div>
+
         <ion-card-title>{{ mision.title }}</ion-card-title>
       </ion-card-header>
 
       <ion-card-content>
-        <p class="mission-description">{{ mision.description }}</p>
+        <p class="mission-description">
+          {{ mision.description }}
+        </p>
 
         <div class="mission-footer">
           <span class="mission-duration">
@@ -49,12 +59,9 @@
             ✨ {{ mision.points }} puntos
           </span>
         </div>
-         <ion-button
-          expand="block"
-          [fill]="isCompleted(mision.id) ? 'outline' : 'solid'"
-          [color]="isCompleted(mision.id) ? 'success' : 'tertiary'"
-          (click)="toggleMission(mision.id)"
-        >
+
+        <ion-button expand="block" [fill]="isCompleted(mision.id) ? 'outline' : 'solid'"
+          [color]="isCompleted(mision.id) ? 'success' : 'tertiary'" (click)="toggleMission(mision.id)">
           {{ isCompleted(mision.id) ? '¡Misión completada! ✓' : 'Completar misión' }}
         </ion-button>
       </ion-card-content>
