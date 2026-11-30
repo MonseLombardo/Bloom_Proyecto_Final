@@ -6,7 +6,11 @@ Bloom es una aplicación móvil desarrollada con Ionic y Angular, orientada a la
 
 El proyecto busca ofrecer un espacio donde los usuarios puedan organizar sus actividades diarias, realizar pequeñas misiones y consultar consejos que fomenten la incorporación de hábitos positivos.
 
-**Estado del proyecto:** En desarrollo.
+**Estado del proyecto:** Finalizado.
+
+## Integrantes
+
+- Monserrat Lombardo
 
 ## Funcionalidades
 
@@ -14,19 +18,21 @@ La aplicación se organiza en tres secciones principales:
 
 ### 1. Mi día
 
-Permite visualizar y realizar el seguimiento de hábitos cotidianos, organizados según el momento del día. Incluye la identificación de hábitos completados y pendientes.
+Permite visualizar y realizar el seguimiento de hábitos cotidianos, organizados según el momento del día: mañana, tarde y noche.
+
+Incluye la posibilidad de registrar hábitos personalizados, identificar actividades completadas y pendientes, y consultar contadores de progreso. La información se conserva mediante almacenamiento local.
 
 ### 2. Misiones
 
 Presenta actividades orientadas a motivar la incorporación de hábitos positivos. Cada misión contiene información como título, descripción, categoría, duración y puntos.
 
-Los datos se obtienen desde un archivo JSON local mediante un servicio desarrollado en Angular.
+Los datos se obtienen desde un archivo JSON local mediante un servicio desarrollado en Angular. También permite marcar las misiones como completadas y conservar el progreso mediante almacenamiento local.
 
 ### 3. Consejos
 
-Ofrece recomendaciones relacionadas con el bienestar, los hábitos y el autocuidado. Los consejos se presentan en tarjetas que incluyen título, descripción y categoría.
+Ofrece recomendaciones relacionadas con el bienestar, los hábitos y el autocuidado. Los consejos se presentan en tarjetas que incluyen título, descripción, categoría e imágenes.
 
-La información se obtiene desde un archivo JSON local mediante un servicio independiente.
+La información se obtiene desde un archivo JSON local mediante un servicio independiente. Las imágenes utilizadas fueron optimizadas y convertidas al formato WebP para reducir su tamaño.
 
 ## Tecnologías utilizadas
 
@@ -64,7 +70,7 @@ src/
 │   ├── data/
 │   │   ├── consejos.json
 │   │   └── misiones.json
-│   └── icon/
+│   └── images/
 ├── environments/
 └── theme/
 ```
@@ -74,6 +80,7 @@ src/
 - **tab1, tab2 y tab3:** contienen las páginas correspondientes a las tres secciones principales.
 - **tabs:** administra la navegación entre las pestañas.
 - **assets/data:** almacena los archivos JSON locales.
+- **assets/images:** contiene los recursos gráficos utilizados en la aplicación.
 - **environments:** contiene la configuración de los entornos de ejecución.
 - **theme:** almacena las variables y estilos globales.
 
@@ -123,11 +130,39 @@ npm run build
 
 ## Capturas de pantalla
 
-En esta sección se incorporarán capturas de las diferentes pantallas de Bloom una vez finalizadas las interfaces y sus funcionalidades.
+A continuación se muestran algunas de las pantallas principales de Bloom.
+
+### Mi día
+
+![Pantalla principal de Mi día](docs/screenshots/mi-dia.jpg)
+
+### Formulario de hábitos
+
+![Formulario para registrar hábitos](docs/screenshots/formulario-habitos.jpg)
+
+### Misiones
+
+![Pantalla de Misiones](docs/screenshots/misiones.jpg)
+
+### Consejos
+
+![Pantalla de Consejos](docs/screenshots/consejos.jpg)
+
+### Bloom en Android
+
+![Bloom ejecutándose en un dispositivo Android](docs/screenshots/bloom-android.jpg)
+
+## Verificación en Android
+
+Se generó una versión APK de depuración mediante Android Studio y se instaló correctamente en un dispositivo Samsung Galaxy A56 5G.
+
+Se realizaron pruebas de funcionamiento de las tres pestañas, navegación entre secciones y conservación de los datos después de cerrar y volver a abrir la aplicación.
 
 ## Estado del desarrollo
 
-Bloom se encuentra en proceso de desarrollo. Se continúa trabajando en la implementación de funcionalidades, mejoras de interfaz, integración de componentes y verificaciones necesarias para cumplir con los requisitos establecidos para el proyecto.
+Bloom ha completado la implementación de sus funcionalidades principales. Se encuentran integradas las tres secciones, la carga de datos JSON locales, la persistencia de información y la ejecución en dispositivos Android.
+
+El proyecto fue probado en navegador y en un dispositivo físico, verificando su navegación y funcionamiento general.
 
 ## Repositorio
 
