@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Bloom_Proyecto_Final</string>
+    <string name="title_activity_main">Bloom_Proyecto_Final</string>
+    <string name="package_name">com.bloom.proyectofinal</string>
+    <string name="custom_url_scheme">com.bloom.proyectofinal</string>
+</resources>
